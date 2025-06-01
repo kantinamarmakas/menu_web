@@ -3,7 +3,7 @@ export default defineNuxtConfig({
 	devtools: { enabled: true },
 
 	app: {
-		baseURL: '/menu_web/',
+		baseURL: '/',
 		buildAssetsDir: 'assets',
 		head: {
 			title: 'Kantina Marmakas - Flavours Journey',

@@ -4,6 +4,8 @@
 .nitro
 .cache
 dist
+.output/*
+static/
 
 # Node dependencies
 node_modules
@@ -21,3 +23,4 @@ logs
 .env
 .env.*
 !.env.example
+dist
