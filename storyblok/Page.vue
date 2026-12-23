@@ -1,8 +1,8 @@
 <template>
-	<div v-editable="blok">
-		<StoryblokComponent v-for="blok in blok.body" :key="blok._uid" :blok="blok" />
+	<div v-editable="block">
+		<StoryblokBlock v-for="blk in block?.body" :key="blk._uid" :block="blk" />
 	</div>
 </template>
 <script setup>
-defineProps({ blok: Object });
+defineProps({ block: Object });
 </script>

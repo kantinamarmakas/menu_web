@@ -1,7 +1,7 @@
 <template>
-	<component v-editable="blok" :is="resolvedComponent" :class="{ 'mb-6': blok?.bottom, 'mt-6': blok?.top }" />
+	<component v-editable="block" :is="resolvedComponent" :class="{ 'mb-6': block?.bottom, 'mt-6': block?.top }" />
 </template>
 <script setup lang="ts">
-const props = defineProps({ blok: Object });
-const resolvedComponent = computed(() => (props.blok?.horizontal ? 'hr' : 'div'));
+const props = defineProps({ block: Object });
+const resolvedComponent = computed(() => (props.block?.horizontal ? 'hr' : 'div'));
 </script>
